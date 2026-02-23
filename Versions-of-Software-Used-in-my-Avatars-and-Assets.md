@@ -18,4 +18,4 @@ _In the future I will not be adding .spp files anymore, as I am moving from Wind
 The version of Krita I use is 5.2.9 (git ac6cae8) (this will probably be changing soon so if you see this and need to know just message me or something! >.>), so anything newer or the same as this can use the included files. Krita is free, if you want to make it a .PSD, be my guest.
 
 ## Poiyomi Toon/Pro/etc (For premade settings)
-Get the latest one here: [Poiyomi Github](https://poiyomi.github.io/vpm/)
+Get the latest one here: [Poiyomi VMP Github](https://poiyomi.github.io/vpm/) This link doesn't open a new tab.
