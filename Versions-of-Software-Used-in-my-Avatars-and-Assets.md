@@ -9,7 +9,7 @@ This one is the most important and required for uploading most avatars. For my a
 ## Blender
 I use the newest version of Blender when available. The version for which my avatars need in order to open or use the .blend file will be listed in the store page.
 
-### Substance 3D Painter
+## Substance 3D Painter
 This one is a little weird because I use a static version of Substance Painter, and this is deprecated from my included files with my avatars moving forward. I used the 11.0.1_2 version, so anything newer or the same as this can use the .spp file I have included in some of my avatars.
 
 _In the future I will not be adding .spp files anymore, as I am moving from Windows to Linux and I have no use for Substance Painter for my textures. In this wiki I will explain how to use and set up Substance Painter files._
