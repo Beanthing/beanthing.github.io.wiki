@@ -1,1 +1,2 @@
 [Welcome!](https://github.com/Beanthing/beanthing.github.io/wiki/Welcome!!)
+[Versions of Software Used in my Avatars and Assets](https://github.com/Beanthing/beanthing.github.io/wiki/Versions-of-Software-Used-in-my-Avatars-and-Assets)
