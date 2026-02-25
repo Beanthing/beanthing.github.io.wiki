@@ -23,3 +23,11 @@ This is where you set up the folder directory and names, type of project, just u
 <img width="968" height="505" alt="image" src="https://github.com/user-attachments/assets/f9c0980b-be6e-4c80-b2ce-f6cbde0f9a9c" />
 
 Both of which will move you to the repositories and add-ons part of the project creation.
+
+The add-ons you want to add depend on what you want to do with the avatar. For example, if you want to add Audiolink to your avatar, you will need to enable it. In this case, if Audiolink doesn't show up in VCC, make sure you have the "Curated" toggle enabled in the top-right drop-down. For Linux/Mac users, follow the instructions here: [Audiolink Github Repo](https://github.com/llealloo/audiolink)
+### The minimum alongside testing the avatar without building the avatar and starting up VRChat is required:
+* VRChat SDK - Avatars and - Base. These come already installed, do not remove them.
+* VRChat Package Resolver Tool (VPM stuff)
+* Av3Emulator (Tests animations, controllers, FX layers, etc.)
+* Gesture Manager (Testing all sorts of other stuff in play-mode)
+* Avatar 3.0 Manager (Also used in conjunction with Av3 and Gesture Manager)
