@@ -1,0 +1,1 @@
+Thanks for coming by! You can join my Discord for updates and more candid conversation here! -> [Discord Server!](https://discord.gg/57qNF2FGxS)
