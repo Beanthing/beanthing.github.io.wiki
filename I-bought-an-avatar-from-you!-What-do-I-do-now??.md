@@ -13,6 +13,8 @@ One thing I use for every avatar setup is VRCFury. It is wise to keep the reposi
 
 Once you have that set up, you will need to create a new project!
 
-Clicky this button. 
+Clicky this button! 
 <img width="265" height="55" alt="image" src="https://github.com/user-attachments/assets/602a87d3-57ac-472a-96c6-2476ab875fa2" /> or 
-<img width="225" height="51" alt="image" src="https://github.com/user-attachments/assets/2db28dd3-caf1-4f07-a4c3-9cb5dc4a80c9" /> :)
+<img width="225" height="51" alt="image" src="https://github.com/user-attachments/assets/2db28dd3-caf1-4f07-a4c3-9cb5dc4a80c9" /> :) Subsequently, you can also add existing project folders to this so it can see that too. Very nifty!
+
+This is where you set up the folder directory and names, just use the latest version of Unity (or potentially the only version you have), and make sure the folder is where you want it. This can be changed later, however!
