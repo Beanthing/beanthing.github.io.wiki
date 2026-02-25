@@ -21,3 +21,5 @@ This is where you set up the folder directory and names, type of project, just u
 
 <img width="1052" height="730" alt="image" src="https://github.com/user-attachments/assets/ec181d84-34ec-4c53-be59-939ccddc09f6" />
 <img width="968" height="505" alt="image" src="https://github.com/user-attachments/assets/f9c0980b-be6e-4c80-b2ce-f6cbde0f9a9c" />
+
+Both of which will move you to the repositories and add-ons part of the project creation.
