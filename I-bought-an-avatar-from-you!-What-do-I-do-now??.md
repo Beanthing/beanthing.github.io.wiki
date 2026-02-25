@@ -8,3 +8,5 @@ The real first thing to do is get the VCC, or VRChat Creator Companion, for Wind
 You can find these here -> [Direct Download for VCC](https://vrchat.com/download/vcc) and [ALCOM Download Page](https://vrc-get.anatawa12.com/en/alcom/). 
 
 Once you get that downloaded, you can now get the correct version of Unity. This version can be downloaded from the respective VCC/ALCOM following the directions after installation. You can point the software to the correct folders you've made, or make a new one, and it should be ready to go.
+
+One thing I use for every avatar setup is VRCFury. It is wise to keep the repository set up on your companion software so it can be easily accessed and updated. The same goes for poiyomi, Gogo Loco, VRCLabs, stuff like that. For the VRCFury Repository installation, follow the instructions here -> [VRCFury Download and Install](https://vrcfury.com/download/)
