@@ -10,3 +10,9 @@ You can find these here -> [Direct Download for VCC](https://vrchat.com/download
 Once you get that downloaded, you can now get the correct version of Unity. This version can be downloaded from the respective VCC/ALCOM following the directions after installation. You can point the software to the correct folders you've made, or make a new one, and it should be ready to go.
 
 One thing I use for every avatar setup is VRCFury. It is wise to keep the repository set up on your companion software so it can be easily accessed and updated. The same goes for poiyomi, Gogo Loco, VRCLabs, stuff like that. For the VRCFury Repository installation, follow the instructions here -> [VRCFury Download and Install](https://vrcfury.com/download/).
+
+Once you have that set up, you will need to create a new project!
+
+Clicky this button. 
+<img width="265" height="55" alt="image" src="https://github.com/user-attachments/assets/602a87d3-57ac-472a-96c6-2476ab875fa2" /> or 
+<img width="225" height="51" alt="image" src="https://github.com/user-attachments/assets/2db28dd3-caf1-4f07-a4c3-9cb5dc4a80c9" /> :)
