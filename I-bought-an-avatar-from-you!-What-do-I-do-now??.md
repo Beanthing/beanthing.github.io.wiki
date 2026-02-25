@@ -1,4 +1,4 @@
-### First, THANK YOU!!
+# First, THANK YOU!!
 ## Second, using my avatars requires a lot of stuff (for the uninitiated!), depending on what you wanna add or do to it!
 
 The first thing you want to do make a master folder for aaaaall your avatars. This is where you're going to house all your avatar project folders and assets! It's good practice to keep it all in one place. I do suggest if you have multiple storage places put it in the bigger one, these projects get kinda big.
