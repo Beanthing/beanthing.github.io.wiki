@@ -36,4 +36,4 @@ The add-ons you want to add depend on what you want to do with the avatar. For e
 
 ## Now you're ready to go into Unity!
 
-After you have all that figured out, on to part 2!
+## On to part 2!
