@@ -5,7 +5,7 @@ The first thing you want to do make a master folder for aaaaall your avatars. Th
 
 The real first thing to do is get UnityHub and the VCC, or VRChat Creator Companion, for Windows only users. A similar program is ALCOM, mostly for Linux and Mac users. This thing will not only help you keep it all organized, but also help you keep the add-ons, packages, repos, etc all up to date and visible to you in one place. As I said in an earlier page if you're rawdogging this without VCC or ALCOM this documentation may not be for you, advanced user!
 
-You can find these here -> [UnityHub Installation Guide](https://docs.unity3d.com/hub/manual/InstallHub.html) [Direct Download for VCC](https://vrchat.com/download/vcc) and [ALCOM Download Page](https://vrc-get.anatawa12.com/en/alcom/). 
+You can find these here -> [UnityHub Installation Guide](https://docs.unity3d.com/hub/manual/InstallHub.html), [Direct Download for VCC](https://vrchat.com/download/vcc), and [ALCOM Download Page](https://vrc-get.anatawa12.com/en/alcom/). 
 
 Once you get that downloaded, you can now get the correct version of Unity. This version can be downloaded from the respective VCC/ALCOM following the directions after installation. You can point the software to the correct folders you've made, or make a new one, and it should be ready to go.
 
