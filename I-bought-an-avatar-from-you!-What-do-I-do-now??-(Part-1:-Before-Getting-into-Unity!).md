@@ -34,4 +34,6 @@ The add-ons you want to add depend on what you want to do with the avatar. For e
 * Avatar 3.0 Manager (Also used in conjunction with Av3 and Gesture Manager)
 * VRCFury (Very powerful tool for making non-destructive additions to avatars using components)
 
+## Now you're ready to go into Unity!
+
 After you have all that figured out, on to part 2!
