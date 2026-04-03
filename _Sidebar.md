@@ -1,9 +1,6 @@
 ## Start Here!
 ### [Welcome!](https://github.com/Beanthing/beanthing.github.io/wiki/Welcome!!)
 
-## Getting stuff working! (Kubuntu KDE users)
-### (Under Construction)
-
 ## Before you start working on an avatar you bought! (or even before you buy!)
 ### [Versions of Software Used in my Avatars and Assets](https://github.com/Beanthing/beanthing.github.io/wiki/Versions-of-Software-Used-in-my-Avatars-and-Assets)
 
