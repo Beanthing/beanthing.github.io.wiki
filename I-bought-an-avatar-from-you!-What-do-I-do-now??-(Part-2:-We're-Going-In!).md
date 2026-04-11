@@ -53,3 +53,5 @@ Click on the main material, or if you can't find it, click the avatar until it i
 
 <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/64985742-045e-4659-86a0-82a941bd8666" /> <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/65111475-7f20-4caa-96de-ff5d8bc65d56" /> 
 <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/7f9be38c-21e7-4dce-b1ed-50a73a61de99" />
+
+Now you can drag and drop your new texture into the little box next to the Albedo and TADAA!
