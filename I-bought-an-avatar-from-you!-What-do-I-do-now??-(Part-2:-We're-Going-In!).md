@@ -34,3 +34,8 @@ Once it's installed, you'll find a folder with your avatar and all its parts in 
 
 For my avatars, all you have to do is open up the scene that has what you're looking for in it. It will look like this:
 <img width="529" height="216" alt="image" src="https://github.com/user-attachments/assets/080ece2f-56c2-4e1a-9b17-96ce23c91400" />
+
+For example, double clicking on the MainMobuScene file, it will bring up the avatar with most features, without face-tracking. We will talk about adding ft in a later part! ;)
+
+Wow, look at this lil guy!
+<img width="1625" height="1273" alt="image" src="https://github.com/user-attachments/assets/92313774-7fb4-4829-93bc-5a9688a9d5b0" />
