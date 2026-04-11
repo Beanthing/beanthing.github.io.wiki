@@ -23,4 +23,9 @@ So when you're first opening Unity. This thing takes forever. It's having to com
 Once it loads, you will be greeted by this empty af screen. On Linux (in my experiences), some files will show up with glitched thumbnails. It's not exactly caused any issues thus far so hopefully that stays benign.
 <img width="2344" height="500" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
 
-Now we must fill it. First and foremost, if you did not install vrcfury or your shader of choice with repository installation (like from part 1) 
+Now we must fill it. First and foremost, if you did not install vrcfury or your shader of choice with repository installation (like from part 1) you will need to add all those things in to let it install before you import the unitypackage.
+
+Simply drag and drop each unitypackage in once downloaded. One at a time, make sure you import everything you need! It will hitch, fuss, moan and complain while this happens, just let it do (especially big stuff like Poiyomi!)
+
+Then, put your avatar's unitypackage in there! It will look something like this:
+<img width="572" height="570" alt="image" src="https://github.com/user-attachments/assets/2428b48d-3e03-435b-b214-3681d15dfe4a" />
