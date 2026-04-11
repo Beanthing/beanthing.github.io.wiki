@@ -21,4 +21,4 @@ So when you're first opening Unity. This thing takes forever. It's having to com
 ### It might ask you if you want to enter safe mode at any time. Ignore that all the time.
 
 Once it loads, you will be greeted by this empty af screen.
-<img width="2344" height="1377" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
+<img width="2344" height="600" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
