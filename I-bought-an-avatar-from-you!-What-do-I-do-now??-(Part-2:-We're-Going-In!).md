@@ -28,4 +28,4 @@ Now we must fill it. First and foremost, if you did not install vrcfury or your 
 Simply drag and drop each unitypackage in once downloaded. One at a time, make sure you import everything you need! It will hitch, fuss, moan and complain while this happens, just let it do (especially big stuff like Poiyomi!)
 
 Then, put your avatar's unitypackage in there! It will look something like this:
-<img width="572" height="570" alt="image" src="https://github.com/user-attachments/assets/2428b48d-3e03-435b-b214-3681d15dfe4a" />
+<img width="572" height="770" alt="image" src="https://github.com/user-attachments/assets/2428b48d-3e03-435b-b214-3681d15dfe4a" />
