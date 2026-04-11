@@ -38,4 +38,4 @@ For my avatars, all you have to do is open up the scene that has what you're loo
 For example, double clicking on the MainMobuScene file, it will bring up the avatar with most features, without face-tracking. We will talk about adding ft in a later part! ;)
 
 Wow, look at this lil guy!
-<img width="1625" height="573" alt="image" src="https://github.com/user-attachments/assets/92313774-7fb4-4829-93bc-5a9688a9d5b0" />
+<img width="1625" height="673" alt="image" src="https://github.com/user-attachments/assets/92313774-7fb4-4829-93bc-5a9688a9d5b0" />
