@@ -37,7 +37,7 @@ Once it's installed, you'll find a folder with your avatar and all its parts in 
 For my avatars, all you have to do is open up the scene that has what you're looking for in it. It will look like this:
 <img width="529" height="216" alt="image" src="https://github.com/user-attachments/assets/080ece2f-56c2-4e1a-9b17-96ce23c91400" />
 
-For example, double clicking on the MainMobuScene file, it will bring up the avatar with most features, without face-tracking. We will talk about adding ft in a later part! ;)
+For example, double clicking on the MainMobuScene file, it will bring up the avatar with most features, without face-tracking. We will talk about adding ft in a later part! ;) If something is missing, you will need to install it. Usually there is a link to what is required. If it isn't please contact me, I may be stupid! :3
 
 Wow, look at this lil guy!
 <img width="1625" height="673" alt="image" src="https://github.com/user-attachments/assets/92313774-7fb4-4829-93bc-5a9688a9d5b0" />
@@ -48,6 +48,8 @@ Using poiyomi, they have a choice between using UV sets. For my avatars, I use a
 
 All my bases, UV0 is the SPP file UV set, UV1 is the atlas texture. It can be found here:
 Click on the main material, or if you can't find it, click the avatar until it is a solid outline with no bones or contacts showing (for non-colorblind folks it is an orange outline) and you will see the material's name. **Find that in the assets and put it somewhere you can access it.** You'll need it.
+
+## Keep this setting's location in mind when you add your Substance Painter textures, you will have to set it to UV0 to use them.
 
 <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/64985742-045e-4659-86a0-82a941bd8666" /> <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/65111475-7f20-4caa-96de-ff5d8bc65d56" /> 
 <img width="715" height="815" alt="image" src="https://github.com/user-attachments/assets/7f9be38c-21e7-4dce-b1ed-50a73a61de99" />
