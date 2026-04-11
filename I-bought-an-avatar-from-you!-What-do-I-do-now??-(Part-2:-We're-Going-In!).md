@@ -18,4 +18,7 @@ Once everything is installed by clicking the plus circle, or by check boxing all
 
 So when you're first opening Unity. This thing takes forever. It's having to compile a bunch of file-trash and scripts you don't even see, let alone use.
 
-### It will occasionally ask you if you want to enter safe mode. Ignore that.
+### It might ask you if you want to enter safe mode at any time. Ignore that all the time.
+
+Once it loads, you will be greeted by this empty af screen.
+<img width="2344" height="1377" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
