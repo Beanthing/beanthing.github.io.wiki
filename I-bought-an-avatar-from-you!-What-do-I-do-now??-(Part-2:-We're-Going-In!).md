@@ -25,7 +25,9 @@ Once it loads, you will be greeted by this empty af screen. On Linux (in my expe
 
 Now we must fill it. First and foremost, if you did not install vrcfury or your shader of choice with repository installation (like from part 1) you will need to add all those things in to let it install before you import the unitypackage.
 
-Simply drag and drop each unitypackage in once downloaded into the black Assets box at the lower 3rd of the screen. One at a time, make sure you import everything you need! It will hitch, fuss, moan and complain while this happens, just let it do (especially big stuff like Poiyomi!)
+Simply drag and drop each unitypackage in once downloaded into the darker gray Assets box at the lower quarter of the screen. One at a time, make sure you import everything you need! It will hitch, fuss, moan and complain while this happens, just let it do (especially big stuff like Poiyomi!)
+<img width="1024" height="405" alt="image" src="https://github.com/user-attachments/assets/2bee8457-9027-42c6-a6fe-a024611ca1cc" />
+
 
 Then, put your avatar's unitypackage in there! It will look something like this:
 <img width="572" height="770" alt="image" src="https://github.com/user-attachments/assets/2428b48d-3e03-435b-b214-3681d15dfe4a" />
