@@ -29,3 +29,8 @@ Simply drag and drop each unitypackage in once downloaded into the black Assets 
 
 Then, put your avatar's unitypackage in there! It will look something like this:
 <img width="572" height="770" alt="image" src="https://github.com/user-attachments/assets/2428b48d-3e03-435b-b214-3681d15dfe4a" />
+
+Once it's installed, you'll find a folder with your avatar and all its parts in it! Or a bunch of files strewn about thrown directly into your asset folder, I'm not judging.
+
+For my avatars, all you have to do is open up the scene that has what you're looking for in it. It will look like this:
+<img width="529" height="216" alt="image" src="https://github.com/user-attachments/assets/080ece2f-56c2-4e1a-9b17-96ce23c91400" />
