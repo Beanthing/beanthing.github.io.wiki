@@ -6,7 +6,7 @@ Actually not really, not yet. We have to make sure everything is installed and g
 
 [Note - Now that I'm using Linux only I kinda don't have access to the VCC anymore. However, the similarities are hopefully enough that it won't hinder you, it's all the same here on out. But you will be only seeing ALCOM from now on. Hopefully this doesn't confuse anyone. >.>]
 
-<img width="1775" height="600" alt="image" src="https://github.com/user-attachments/assets/3ade48d4-834c-45bf-94ea-bab2975275c1" />
+<img width="1775" height="500" alt="image" src="https://github.com/user-attachments/assets/3ade48d4-834c-45bf-94ea-bab2975275c1" />
 
 This is an example of what you might see with a typical avatar. This is the default things I use for Mobu, my manta ray avatar base. I will be using that base for this example moving forward!
 
@@ -21,4 +21,4 @@ So when you're first opening Unity. This thing takes forever. It's having to com
 ### It might ask you if you want to enter safe mode at any time. Ignore that all the time.
 
 Once it loads, you will be greeted by this empty af screen.
-<img width="2344" height="600" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
+<img width="2344" height="500" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
