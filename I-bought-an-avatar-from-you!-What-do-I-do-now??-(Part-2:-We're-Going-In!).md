@@ -20,5 +20,7 @@ So when you're first opening Unity. This thing takes forever. It's having to com
 
 ### It might ask you if you want to enter safe mode at any time. Ignore that all the time.
 
-Once it loads, you will be greeted by this empty af screen.
+Once it loads, you will be greeted by this empty af screen. On Linux (in my experiences), some files will show up with glitched thumbnails. It's not exactly caused any issues thus far so hopefully that stays benign.
 <img width="2344" height="500" alt="image" src="https://github.com/user-attachments/assets/8f35746a-74fc-4e4c-ada5-d92e97899402" />
+
+Now we must fill it. First and foremost, if you did not install vrcfury or your shader of choice with repository installation (like from part 1) 
