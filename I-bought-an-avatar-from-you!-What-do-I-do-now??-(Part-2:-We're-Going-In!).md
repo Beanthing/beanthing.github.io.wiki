@@ -12,6 +12,10 @@ This is an example of what you might see with a typical avatar. This is the defa
 
 Heads up, if you see the version number and it's green with a green arrow next to it, that means it needs an update! Always back up your files if you need to update major things like the SDK. Just to be safe!
 
-Once everything is installed by clicking the plus circle, or by check boxing all of the ones you need and clicking "install selected packages" at the top, you are ready to click "Open Unity" at the top right! :D 
+Once everything is installed by clicking the plus circle, or by check boxing all of the ones you need and clicking "install selected" or something like that at the top of the list, you are ready to click "Open Unity" at the top right! :D 
 
 # Okay now we're in Unity. Finally.
+
+So when you're first opening Unity. This thing takes forever. It's having to compile a bunch of file-trash and scripts you don't even see, let alone use.
+
+### It will occasionally ask you if you want to enter safe mode. Ignore that.
