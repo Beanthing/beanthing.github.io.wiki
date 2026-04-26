@@ -11,7 +11,7 @@ Next install Monado through your system package manager. For Debian based system
 Once the Monado service is installed and you have the Envision Appimage, run Envision.
 
 <img width="744" height="643" alt="Using VRC on Linux_photo_2" src="https://github.com/user-attachments/assets/1db56559-c049-4c4a-bce0-9d492d89bd73" />
- 
+
 You will see a window similar to this. If you already have completed your Steam Room calibration, You will not see the warning about the missing SteamVR room configuration. 
 
 First, you need to set your lighthouse driver up. 
