@@ -1,6 +1,6 @@
 Once you have all of the above complete, you are ready to test that VR is working through the Monado service that you installed earlier. 
 
-Please Note: Before starting make sure that VRC actually works in desktop mode and will launch on your system. There is a dedicated section for running VRC on Linux HERE
+Please Note: Before starting make sure that VRC actually works in desktop mode and will launch on your system. There is a dedicated section for running VRC on Linux [HERE](https://github.com/Beanthing/beanthing.github.io/wiki/Running-VRChat-on-Linux)
 
 To start, launch Steam before you open the Envision Appimage. Then place your HMD on the floor in approximately the calibration location. You can place any other trackers on your body, the HMD just needs to be on the floor. Next turn on all your trackers. This will activate SteamVR, and is why you needed to disable the “Turn off controllers when existing SteamVR" earlier in this process. 
 
