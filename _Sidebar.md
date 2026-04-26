@@ -9,7 +9,7 @@
 ### [Part 2: We're Going In!](https://github.com/Beanthing/beanthing.github.io/wiki/I-bought-an-avatar-from-you!-What-do-I-do-now%3F%3F-(Part-2:-We're-Going-In!))
 
 ## Using VR and VRC on Linux
-### Disclaimer
+### [Disclaimer](https://github.com/Beanthing/beanthing.github.io/wiki/Disclaimer)
 ### Setting Up SteamVR
 ### Calibrating Your Head Mounted Display (HMD)
 ### Running VRChat Through Envision
