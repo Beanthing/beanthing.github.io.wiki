@@ -10,7 +10,7 @@
 
 ## Using VR and VRC on Linux
 ### [Disclaimer](https://github.com/Beanthing/beanthing.github.io/wiki/Disclaimer)
-### Setting Up SteamVR
+### [Setting Up SteamVR](https://github.com/Beanthing/beanthing.github.io/wiki/Setting-Up-SteamVR)
 ### Calibrating Your Head Mounted Display (HMD)
 ### Running VRChat Through Envision
 ### Running VRChat On Linux
