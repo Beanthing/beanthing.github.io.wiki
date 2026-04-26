@@ -54,7 +54,7 @@ Once all the missing dependencies have been installed, click on the three dots a
 
 Let Envision run through the process of building Monado. This can take a few minutes. Once you reach the end, near the end of the build process, the following message will appear, asking if you want to Set Capabilities. 
 
-<figure class="image"><img style="aspect-ratio:738/628;" src="5_Using VRC on Linux_photo_2.jpg" width="738" height="628"></figure>
+<img width="738" height="628" alt="5_Using VRC on Linux_photo_2" src="https://github.com/user-attachments/assets/0cd2dfa1-bc02-4870-ad96-817410f870e4" />
 
 Click yes and and let the process run until you see the following message. 
 
