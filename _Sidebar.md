@@ -13,7 +13,7 @@
 ### [Setting Up SteamVR](https://github.com/Beanthing/beanthing.github.io/wiki/Setting-Up-SteamVR)
 ### [Setting Up Envision](https://github.com/Beanthing/beanthing.github.io/wiki/Setting-Up-Envision)
 ### [Calibrating Your Head Mounted Display (HMD)](https://github.com/Beanthing/beanthing.github.io/wiki/Calibrating-Your-Head-Mounted-Display-(HMD))
-### Running VRChat Through Envision
+### [Running VRChat Through Envision](https://github.com/Beanthing/beanthing.github.io/wiki/Running-VRChat-Through-Envision)
 ### Running VRChat On Linux
 ### WayVR
 ### Helpful Links
