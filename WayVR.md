@@ -1,0 +1,1 @@
+WayVR is simple to install and use. Simply download the appimage from [here](https://github.com/wayvr-org/wayvr). Then after you start the Monado service through Envision, simply start WayVR and it will run in the background. 
