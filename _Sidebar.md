@@ -17,4 +17,4 @@
 ### [Running VRChat On Linux](https://github.com/Beanthing/beanthing.github.io/wiki/Running-VRChat-on-Linux)
 ### [WayVR](https://github.com/Beanthing/beanthing.github.io/wiki/WayVR)
 ### [Helpful Links](https://github.com/Beanthing/beanthing.github.io/wiki/Helpful-Links)
-### Troubleshooting
+### [Troubleshooting](https://github.com/Beanthing/beanthing.github.io/wiki/Troubleshooting)
