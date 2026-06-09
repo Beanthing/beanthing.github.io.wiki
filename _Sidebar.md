@@ -1,4 +1,4 @@
-## Start Here!
+# Start Here!
 ### [Welcome!](https://github.com/Beanthing/beanthing.github.io/wiki/Welcome!!)
 
 ## Before you start working on an avatar you bought! (or even before you buy!)
