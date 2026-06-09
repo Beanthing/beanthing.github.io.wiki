@@ -8,6 +8,12 @@
 ### [Part 1: Before Getting into Unity!](https://github.com/Beanthing/beanthing.github.io/wiki/I-bought-an-avatar-from-you!-What-do-I-do-now%3F%3F-(Part-1:-Before-Getting-into-Unity!))
 ### [Part 2: We're Going In!](https://github.com/Beanthing/beanthing.github.io/wiki/I-bought-an-avatar-from-you!-What-do-I-do-now%3F%3F-(Part-2:-We're-Going-In!))
 
+## Editing your Avatar
+### Part 1: Textures using UCUPaint and Substance Painter 3D
+### Part 2: Editing the Mesh
+### Part 3: Assets
+### Part 4: Audiolink and other fun shader shenanigans
+
 ## Troubleshooting Unity
 
 ## Using VR and VRC on Linux (Please read disclaimer before starting)
