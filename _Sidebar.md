@@ -15,6 +15,7 @@
 ### Part 4: Audiolink and other fun shader shenanigans
 
 ## Troubleshooting Unity
+### [My Textures are Jumbled When I Put it in the Default Material!](https://github.com/Beanthing/beanthing.github.io/wiki/My-Textures-are-Jumbled-When-I-Put-it-in-the-Default-Material!)
 
 # Using VR and VRC on Linux (Please read disclaimer before starting)
 ### [Disclaimer](https://github.com/Beanthing/beanthing.github.io/wiki/Disclaimer)
