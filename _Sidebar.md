@@ -16,7 +16,7 @@
 
 ## Troubleshooting Unity
 
-## Using VR and VRC on Linux (Please read disclaimer before starting)
+# Using VR and VRC on Linux (Please read disclaimer before starting)
 ### [Disclaimer](https://github.com/Beanthing/beanthing.github.io/wiki/Disclaimer)
 ### [Setting Up SteamVR](https://github.com/Beanthing/beanthing.github.io/wiki/Setting-Up-SteamVR)
 ### [Setting Up Envision](https://github.com/Beanthing/beanthing.github.io/wiki/Setting-Up-Envision)
